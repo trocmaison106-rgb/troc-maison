@@ -231,3 +231,9 @@ header:not(.ts-header),nav:not(.ts-bottom){display:none!important}
   border-top:1px solid #eadfb8;padding-top:6px;margin-top:2px!important;
   display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden!important;
   text-align:justify!important;hyphens:auto}
+
+/* BUREAU-v1 */
+@media (min-width:900px){
+main{max-width:1100px;margin-inline:auto}
+.ts-bottom{left:50%;right:auto;width:min(640px,94vw);transform:translateX(-50%);border-radius:16px 16px 0 0}
+}
