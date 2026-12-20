@@ -7,3 +7,14 @@
 .ts-tile span{display:block!important;width:2.2rem;height:2.2rem;font-size:2rem!important;line-height:1!important;text-align:center}
 .ts-tiles .ts-tile:nth-child(2) span{filter:invert(1) brightness(1.8)}
 body::after{content:"";display:block;height:calc(96px + env(safe-area-inset-bottom,0px))}
+
+/* == PATCH-AFFICHAGE v1 == */
+:root{--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html body{padding-top:calc(56px + var(--sat))!important;padding-bottom:calc(68px + var(--sab))!important}
+html .ts-header{box-sizing:border-box;height:calc(56px + var(--sat));padding-top:var(--sat)}
+html .ts-bottom{box-sizing:border-box!important;height:calc(54px + var(--sab))!important;padding-bottom:var(--sab)}
+html .ts-toast{bottom:calc(68px + var(--sab))}
+html .x-close{top:calc(68px + var(--sat))}
+@supports (-webkit-touch-callout:none){input,select,textarea{font-size:max(16px,1em)}}
+
